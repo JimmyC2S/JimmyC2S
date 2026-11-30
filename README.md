@@ -1,4 +1,4 @@
-# 💫 About Me:Jimmy Michalski C2S
+# 💫 About Me:Jimmy Michalski C2S Sécurité
 Je suis passionné par l’informatique depuis de nombreuses années, 25ans dans la maintenance informatique, 6 ans en tantqu’administrateur de réseaux avec 650 machines. <br> J’ai saisi l’opportunité de
 me développer dans un autre domaine du monde digital et de proposer mes services dans la création de sites internet fiables.<br> Aujourd'hui j'apprends différents code afin d'améliorer les services proposés.
 
